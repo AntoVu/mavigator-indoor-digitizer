@@ -85,7 +85,7 @@
    "folder": "CAPPA",
    "layouts": 5
   },
-  "misc-college-park-center": {
+  "outdoor-college-park-center": {
    "name": "College Park Center",
    "folder": "CPC",
    "layouts": 3
@@ -165,22 +165,22 @@
    "folder": "MAC",
    "layouts": 2
   },
-  "academic-wetsel-building": {
+  "administration-wetsel-building": {
    "name": "Wetsel Building",
    "folder": "WET",
    "layouts": 2
   },
-  "academic-swift-center": {
+  "administration-swift-center": {
    "name": "Swift Center",
    "folder": "SC",
    "layouts": 2
   },
-  "academic-health-center": {
+  "student-health-center": {
    "name": "Health Center",
    "folder": "HLTH",
    "layouts": 2
   },
-  "academic-thermal-energy-plant": {
+  "administration-thermal-energy-plant": {
    "name": "Thermal Energy Plant",
    "folder": "ThermalPlant",
    "layouts": 2
@@ -225,7 +225,7 @@
    "folder": "CMPC",
    "layouts": 1
   },
-  "misc-the-commons": {
+  "student-the-commons": {
    "name": "The Commons",
    "folder": "TCOM",
    "layouts": 1
@@ -260,7 +260,7 @@
    "folder": "softball",
    "layouts": 1
   },
-  "misc-tennis-center": {
+  "outdoor-tennis-center": {
    "name": "Tennis Center",
    "folder": "Tennis",
    "layouts": 1
@@ -285,7 +285,7 @@
    "folder": "WELC",
    "layouts": 1
   },
-  "academic-tri-pre-college-programs": {
+  "administration-tri-pre-college-programs": {
    "name": "Tri Pre College Programs",
    "folder": "POL",
    "layouts": 1
